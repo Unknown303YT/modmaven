@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.riverstone.driftsmp",
+    "module": "DriftAdmin",
+    "version": "0.9.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "DriftAdmin-0.9.0.jar",
+          "url": "DriftAdmin-0.9.0.jar",
+          "size": 121005,
+          "sha512": "730f49f77a1f2a525b820f852d42134f9b374a6793ba8ed8edddcad32341527c570db82f3a17833df51884d5570a4e5a42c7fe3b505ce9a4e86fcab3ac1082e9",
+          "sha256": "47d1d1a2dec928e8f4e9ffd7d232b5203aff03bd70527f9c5eb1b4bdea2175b3",
+          "sha1": "e36f6ff13886415207659458b2cb8a6890a9867a",
+          "md5": "b4d728b4ee39e13c4c112fa5e80b5a7f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "DriftAdmin-0.9.0.jar",
+          "url": "DriftAdmin-0.9.0.jar",
+          "size": 121005,
+          "sha512": "730f49f77a1f2a525b820f852d42134f9b374a6793ba8ed8edddcad32341527c570db82f3a17833df51884d5570a4e5a42c7fe3b505ce9a4e86fcab3ac1082e9",
+          "sha256": "47d1d1a2dec928e8f4e9ffd7d232b5203aff03bd70527f9c5eb1b4bdea2175b3",
+          "sha1": "e36f6ff13886415207659458b2cb8a6890a9867a",
+          "md5": "b4d728b4ee39e13c4c112fa5e80b5a7f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "DriftAdmin-0.9.0-sources.jar",
+          "url": "DriftAdmin-0.9.0-sources.jar",
+          "size": 63824,
+          "sha512": "e7223bb1fa358e887983b7402ba7ea836846bc6d90583a139b8676f6c0770b4802eb5e5cc071b09fedabb8c0ba1e4968edaaf52bed8951e35b6fdb1b6788f1a0",
+          "sha256": "90d88cc03d2539cd04615ebc87904303099d53942058061848e172663bf4b862",
+          "sha1": "f0ca6f1262a9e6a07af12497acd8586f8cf434a6",
+          "md5": "762d55a996822b34adcc90f77b460387"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "DriftAdmin-0.9.0-javadoc.jar",
+          "url": "DriftAdmin-0.9.0-javadoc.jar",
+          "size": 302309,
+          "sha512": "797d571af5d48b109d217a60df2d3e58902ce10173fc4775c67f73445ede4d13a6c2b41faa6fe63f23c1eba9208e6911e3b143296c946f25785bce851da182cd",
+          "sha256": "cfcdc27e2c3b18f4a765ad42584d9841ee549a724156eb90ceae09a9a7b0c1c5",
+          "sha1": "16102f84b2ab1e344eda8a71b64a195444bf6430",
+          "md5": "4784f5e30eeec6e46ac6f3aa5da190df"
+        }
+      ]
+    }
+  ]
+}
